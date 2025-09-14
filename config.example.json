@@ -1,0 +1,46 @@
+{
+  "CheckIntervalSeconds": 300,
+  "SteamCmdPath": "steamcmd.exe",
+  "VerboseLogging": true,
+  "LogSteamCmdOutput": true,
+  "CreateBackups": true,
+  "BackupDirectory": "backups",
+  "MaxBackupsToKeep": 3,
+  "SteamCmdLogDirectory": "steamcmd-logs",
+  "UseAnonymousLogin": true,
+  "SteamUsername": null,
+  "SteamPassword": null,
+  "SteamGuardCode": null,
+  "AppId": 221100,
+  "ValidateDownloads": true,
+  "DownloadRetryCount": 2,
+  "SteamCmdEncoding": "oem",
+  "EnableClientHasher": false,
+  "ClientHasherPath": "C:\\Users\\User\\Downloads\\RGDayZ.Hashes.exe",
+  "ClientDirectoryPath": "F:\\Games\\DayZ\\Content",
+  "ClientHasherAutoType": true,
+  "ClientHasherSendKeysDelayMs": 1200,
+  "ClientHasherUsePowershell": true,
+  "ClientHasherCopyOutput": false,
+  "ClientHasherCopyTargetPath": "C:\\DayZServer\\download_info.json",
+  "ClientHasherCopyOverwrite": true,
+  "ClientHasherOutputFileName": "download_info.json",
+  "ClientHasherAutoClose": true,
+  "ClientHasherMaxWaitSeconds": 600,
+  "Mods": [
+    {
+      "SteamId": 1559212036,
+      "LocalPath": "C:\\DayZServer\\@CF",
+      "Name": "Community Framework",
+      "LastUpdated": null,
+      "LastKnownSize": null
+    },
+    {
+      "SteamId": 1565871491,
+      "LocalPath": "C:\\DayZServer\\@AnotherMod", 
+      "Name": "Example Mod",
+      "LastUpdated": null,
+      "LastKnownSize": null
+    }
+  ]
+}
